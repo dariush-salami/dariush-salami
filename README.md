@@ -1,94 +1,510 @@
-<h1> Dariush Salami </h1>
-<p align='center'>
-</p>
-   <a href="https://www.linkedin.com/in/dariush-salami/" target="_blank">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>   
-   <a href="https://stackoverflow.com/users/3942213/dariush-salami" target="_blank">
-    <img alt="Stack Overflow" src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white">
-  </a>  
-  <a href="https://www.instagram.com/salamidariush/" target="_blank">
-    <img alt="Instagram" src="https://img.shields.io/badge/-Instagram-2EC866?style=for-the-badge&logo=Instagram&logoColor=white">
-  </a>
 
-I am a data enthusiast with four years of experience in industry as a data scientist and software developer plus three years of experience in research as a PhD researcher and Marie Skłodowska Curie fellow in ML for Wireless Communication. I have both theoretical and practical knowledge of working with Machine Learning and RF Sensing and Communication in development and production environments. I am keen to work in an international environment on large-scale and data-driven projects.
+<!-- ================================================== -->
+<!--                     HERO                           -->
+<!-- ================================================== -->
 
-<h2> Skills <img src = "https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width = 32px> </h2>
-<a href="https://www.java.com" target="_blank"> 
-    <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white">
-  </a>
+<div align="center">
 
-   <a href="https://www.python.org" target="_blank">
-    <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  </a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c14,50:172536,100:0f766e&height=240&section=header&text=DARIUSH%20SALAMI&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ph.D.%20%20%2F%20%20Researcher%20%20%2F%20%20Engineer%20%20%2F%20%20Founder&descSize=15&descAlignY=58&animation=fadeIn" />
 
-   <a href="https://scikit-learn.org/" target="_blank">
-    <img alt="Scikit" src="https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white">
-  </a>
+<a href="https://github.com/Sens-Wear">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&duration=3500&pause=1800&color=64748B&center=true&vCenter=true&width=700&lines=Engineering+intelligence+beyond+the+screen.;From+physical+signals+to+intelligent+action.;Building+at+the+intersection+of+AI+and+hardware." alt="Research vision" />
+</a>
 
-   <a href="https://pytorch.org/" target="_blank">
-    <img alt="Pytorch" src="https://img.shields.io/badge/Pytorch-D00000?style=for-the-badge&logo=Pytorch&logoColor=white">
-  </a>
-  
-  <a href="https://www.tensorflow.org/" target="_blank">
-    <img alt="Tensorflow" src="https://img.shields.io/badge/Tensorflow-D00000?style=for-the-badge&logo=Tensorflow&logoColor=white">
-  </a>
-  
-  <a href="https://keras.io/" target="_blank">
-    <img alt="Keras" src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white">
-  </a>
+<br>
 
-   <a href="https://numpy.org/" target="_blank">
-    <img alt="Numpy" src="https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white">
-  </a>
+![Nokia Bell Labs](https://img.shields.io/badge/NOKIA-BELL_LABS-101827?style=for-the-badge)
+![Aalto University](https://img.shields.io/badge/AALTO-UNIVERSITY-101827?style=for-the-badge)
+![SensWear](https://img.shields.io/badge/SENS-WEAR-0F766E?style=for-the-badge)
 
-   <a href="https://pandas.pydata.org/" target="_blank">
-    <img alt="Pandas" src="https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white">
-  </a>
+<br>
 
-   <a href="https://plotly.com/" target="_blank">
-    <img alt="Plotly" src="https://img.shields.io/badge/Plotly-239120?style=for-the-badge&logo=plotly&logoColor=white">
-  </a>
+<a href="https://scholar.google.com/scholar?q=Dariush+Salami">
+  <img src="https://img.shields.io/badge/Publications-Google_Scholar-181717?style=flat-square&logo=googlescholar&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/search/results/people/?keywords=Dariush%20Salami">
+  <img src="https://img.shields.io/badge/Network-LinkedIn-181717?style=flat-square&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://sens-wear.com/">
+  <img src="https://img.shields.io/badge/Venture-SensWear-181717?style=flat-square&logo=github&logoColor=white" />
+</a>
 
-   <a href="https://kubernetes.io/" target="_blank">
-    <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-FF4B4B?style=for-the-badge&logo=Kubernetes&logoColor=white">
-  </a>
-<a href="https://www.mongodb.com/"><img alt="MongoDB" src="https://img.shields.io/badge/Mongodb-CC2927?style=for-the-badge&logo=Mongodb&logoColor=white"></a>
+<sub>HELSINKI, FINLAND &nbsp; / &nbsp; RESEARCH · ENGINEERING · ENTREPRENEURSHIP</sub>
 
-   <a href="https://opencv.org/" target="_blank">
-    <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white">
-  </a>
-   <a href="https://www.selenium.dev/" target="_blank">
-    <img alt="Selenium" src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white">
-  </a>
-   <a href="https://jupyter.org/" target="_blank">
-    <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white">
-  </a>
-<a href="https://www.heroku.com/"><img alt="Heroku" src="https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white"></a>
-<a href="https://www.docker.com/"><img alt="Docker" src="https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white"></a>
-<a href="https://github.com/pyg-team/pytorch_geometric"><img alt="Pytorchgeo" src="https://img.shields.io/badge/Pytorchgeo-000000?style=for-the-badge&logo=Pytorchgeo&logoColor=white"></a>
+</div>
 
-<h2> Github Stats (Expand to View) <img src = "https://i.pinimg.com/originals/65/c4/f4/65c4f452571be1261e9c623f7da488ac.gif" width = 35px> </h2>
+<br>
 
-<details> 
-  <summary><b>💻 GitHub Profile Stats</b></summary>
-  <br/>
-  <p align="center">
-    <a href="https://github.com/anuraghazra/github-readme-stats"><img alt="Aastha's Github Stats" src="https://github-readme-stats.vercel.app/api?username=dariush-salami&show_icons=true&count_private=true&theme=algolia" height="192px"/></a>
-<br/>
-  &nbsp;
-	  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dariush-salami&show_icons=true&locale=en&layout=compact&theme=algolia" alt="aastha12" height="192px"/>
-  <br/>
-  </p>
-</details>
+<!-- ================================================== -->
+<!--                   RESEARCH VISION                  -->
+<!-- ================================================== -->
 
+## `01` — The Intersection
 
-<details>
-  <summary><b>⚡ Recent GitHub Activity</b></summary>
-  <br/>
-   <a href="https://github.com/aastha12"><img alt="Aastha's Activity Graph" src="https://activity-graph.herokuapp.com/graph?username=dariush-salami&custom_title=Aastha's%20Contribution%20Graph&theme=react-dark" /></a>
-  <br/>
+<table>
+<tr>
+<td width="58%" valign="top">
 
-</details>
+### Intelligence beyond the screen.
 
-<br/>
+I am a researcher, engineer, and deep-tech founder 
+working at the intersection of artificial intelligence, 
+wireless systems, embedded computing, and 
+human–computer interaction.
+
+My work spans the entire technology stack — from 
+physical signals and sensing hardware to machine 
+learning architectures and intelligent applications.
+
+I am interested in systems that do not merely process 
+information, but perceive, understand, and act upon 
+the physical world.
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+```mermaid
+graph TD
+    A["Physical World"] --> B["Perception"]
+    B --> C["Intelligence"]
+    C --> D["Action"]
+    D --> A
+
+    style A fill:#101827,color:#ffffff,stroke:#64748b
+    style B fill:#172536,color:#ffffff,stroke:#64748b
+    style C fill:#0f766e,color:#ffffff,stroke:#14b8a6
+    style D fill:#172536,color:#ffffff,stroke:#64748b
+```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+$$
+\underbrace{\mathcal{P}(x_t)}_{\text{Perception}}
+\;\longrightarrow\;
+\underbrace{\mathcal{I}(z_t)}_{\text{Intelligence}}
+\;\longrightarrow\;
+\underbrace{\mathcal{A}(a_t)}_{\text{Action}}
+$$
+
+<sub>ONE RESEARCH VISION. MULTIPLE TECHNOLOGICAL DOMAINS.</sub>
+
+</div>
+
+<br>
+
+<!-- ================================================== -->
+<!--                    AFFILIATIONS                    -->
+<!-- ================================================== -->
+
+## `02` — Where I Build
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+
+### INDUSTRY
+
+<br>
+
+**Nokia Bell Labs**
+
+Research Scientist
+
+<br>
+
+AI-native wireless systems, 
+integrated sensing and communication, 
+network intelligence and resilience.
+
+<br>
+
+<a href="https://www.bell-labs.com/">
+  <img src="https://img.shields.io/badge/Industrial_Research-101827?style=flat-square" />
+</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### ACADEMIA
+
+<br>
+
+**Aalto University**
+
+Postdoctoral Researcher
+
+<br>
+
+Human-centric sensing, 
+ubiquitous computing, wearable 
+technologies and privacy-aware AI.
+
+<br>
+
+<a href="https://www.aalto.fi/">
+  <img src="https://img.shields.io/badge/Academic_Research-101827?style=flat-square" />
+</a>
+
+</td>
+<td width="33%" align="center" valign="top">
+
+### VENTURE
+
+<br>
+
+**SensWear**
+
+Founder & CEO
+
+<br>
+
+Open-source wearable infrastructure, 
+modular electronics, embedded 
+intelligence and developer ecosystems.
+
+<br>
+
+<a href="https://sens-wear.com/">
+  <img src="https://img.shields.io/badge/Deep_Tech-0F766E?style=flat-square" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ================================================== -->
+<!--                  RESEARCH FRONTIERS                -->
+<!-- ================================================== -->
+
+## `03` — Research Frontiers
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<sub>DOMAIN / 01</sub>
+
+### Artificial Intelligence
+
+Designing efficient, generalizable learning 
+architectures for complex real-world systems.
+
+`Graph Neural Networks` `Deep Learning` 
+`Reinforcement Learning` `Transformers` 
+`Knowledge Distillation` `Federated Learning`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>DOMAIN / 02</sub>
+
+### Wireless Intelligence
+
+Transforming wireless infrastructure from 
+communication networks into intelligent 
+distributed sensing systems.
+
+`6G` `ISAC` `mmWave Radar` `RF Sensing` 
+`Network Resilience` `AI-native RAN`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>DOMAIN / 03</sub>
+
+### Embedded Intelligence
+
+Bridging intelligent algorithms and physical 
+devices through hardware–software co-design.
+
+`Wearable Computing` `Edge AI` `Embedded Systems` 
+`Sensor Fusion` `Low-Power Systems` `BLE`
+
+</td>
+<td width="50%" valign="top">
+
+<sub>DOMAIN / 04</sub>
+
+### Human–Computer Interaction
+
+Creating technologies that understand humans 
+while respecting their privacy and autonomy.
+
+`Ubiquitous Computing` `Human Activity Recognition` 
+`Privacy-Aware Sensing` `Digital Health`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<sub>EMERGING RESEARCH DIRECTION / 05</sub>
+
+### Universal Perception-to-Action Systems
+
+Exploring a unified intelligence layer that enables 
+AI agents to operate across digital applications and 
+physical environments — with low latency, minimal 
+computational cost, and strong generalization.
+
+Moving beyond graphical user interfaces toward 
+AI-native interfaces and autonomous interaction.
+
+`AI Interfaces` `Autonomous Agents` `Action Models` 
+`Embodied AI` `Efficient Inference`
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ================================================== -->
+<!--                   FEATURED VENTURE                 -->
+<!-- ================================================== -->
+
+## `04` — Building SensWear
+
+<div align="center">
+
+<a href="https://github.com/Sens-Wear">
+  <img width="100" src="https://github.com/Sens-Wear.png" alt="SensWear" />
+</a>
+
+<h2>Open hardware. Open software. Open possibilities.</h2>
+
+An open foundation for the next generation of wearable technologies.
+
+![Open Source](https://img.shields.io/badge/OPEN-SOURCE-0F766E?style=for-the-badge)
+![MIT](https://img.shields.io/badge/LICENSE-MIT-101827?style=for-the-badge)
+![Modular](https://img.shields.io/badge/DESIGN-MODULAR-101827?style=for-the-badge)
+
+</div>
+
+SensWear is an open-source, modular wearable computing 
+platform that enables researchers, engineers, and 
+companies to build customized wearable technologies 
+without starting from scratch.
+
+Our ambition is to make wearable hardware development 
+as accessible, extensible, and programmable as 
+modern software development.
+
+```mermaid
+graph TD
+    A["AI & Intelligence"]
+    B["Cloud Infrastructure"]
+    C["Applications"]
+    D["Developer SDKs"]
+    E["Embedded Firmware"]
+    F["Modular Hardware"]
+
+    A <--> B
+    B <--> C
+    C <--> D
+    D <--> E
+    E <--> F
+
+    F --- G["Sensors"]
+    F --- H["Actuators"]
+    F --- I["Form Factors"]
+
+    style A fill:#0f766e,color:#ffffff,stroke:#14b8a6
+    style B fill:#172536,color:#ffffff,stroke:#64748b
+    style C fill:#172536,color:#ffffff,stroke:#64748b
+    style D fill:#172536,color:#ffffff,stroke:#64748b
+    style E fill:#172536,color:#ffffff,stroke:#64748b
+    style F fill:#101827,color:#ffffff,stroke:#64748b
+```
+
+<div align="center">
+
+<a href="https://sens-wear.com/">
+  <img src="https://img.shields.io/badge/EXPLORE-WEBSITE-0F766E?style=for-the-badge" />
+</a>
+<a href="https://github.com/Sens-Wear">
+  <img src="https://img.shields.io/badge/EXPLORE-SOURCE_CODE-101827?style=for-the-badge&logo=github" />
+</a>
+<a href="https://qs.sens-wear.com/">
+  <img src="https://img.shields.io/badge/EXPLORE-DOCUMENTATION-101827?style=for-the-badge" />
+</a>
+
+</div>
+
+<br>
+
+<!-- ================================================== -->
+<!--                   SELECTED RESEARCH                -->
+<!-- ================================================== -->
+
+## `05` — Selected Research
+
+<table>
+<tr>
+<td width="12%" align="center">
+
+**01**
+
+</td>
+<td>
+
+**Spectrum-Aware Human-Centric Sensing**
+
+Multi-scale understanding of humans and physical 
+environments using mmWave radar and deep learning.
+
+`RF Sensing` `Graph Neural Networks` `Computer Vision`
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**02**
+
+</td>
+<td>
+
+**AI-Native Wireless Infrastructure**
+
+Intelligent wireless networks capable of sensing, 
+adapting, and responding to their environments.
+
+`6G` `ISAC` `Network Intelligence`
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**03**
+
+</td>
+<td>
+
+**Privacy-Aware Machine Perception**
+
+Learning representations that preserve task-relevant 
+information while minimizing identity disclosure.
+
+`Privacy` `Representation Learning` `RF Sensing`
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+**04**
+
+</td>
+<td>
+
+**Open Wearable Computing**
+
+Modular hardware and software infrastructure for 
+accelerating wearable technology research.
+
+`Open Hardware` `Embedded AI` `Ubiquitous Computing`
+
+[Explore the platform paper](https://arxiv.org/abs/2609.35777)
+
+</td>
+</tr>
+</table>
+
+<div align="right">
+
+[Full publication record →](https://scholar.google.com/scholar?q=Dariush+Salami)
+
+</div>
+
+<br>
+
+<!-- ================================================== -->
+<!--                     TECHNOLOGY                     -->
+<!-- ================================================== -->
+
+## `06` — Engineering Across the Stack
+
+<div align="center">
+
+| Layer | Technologies |
+| :--- | :--- |
+| Intelligence | ![PyTorch](https://img.shields.io/badge/PyTorch-181717?style=flat-square&logo=pytorch) ![TensorFlow](https://img.shields.io/badge/TensorFlow-181717?style=flat-square&logo=tensorflow) ![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python) |
+| Systems | ![C](https://img.shields.io/badge/C-181717?style=flat-square&logo=c) ![C++](https://img.shields.io/badge/C++-181717?style=flat-square&logo=cplusplus) ![Linux](https://img.shields.io/badge/Linux-181717?style=flat-square&logo=linux) |
+| Embedded | ![Zephyr](https://img.shields.io/badge/Zephyr_RTOS-181717?style=flat-square) ![Nordic](https://img.shields.io/badge/Nordic_Semiconductor-181717?style=flat-square) ![Bluetooth](https://img.shields.io/badge/Bluetooth_LE-181717?style=flat-square&logo=bluetooth) |
+| Hardware | ![PCB](https://img.shields.io/badge/PCB_Design-181717?style=flat-square) ![RF](https://img.shields.io/badge/RF_Systems-181717?style=flat-square) ![Sensors](https://img.shields.io/badge/Sensor_Systems-181717?style=flat-square) |
+| Applications | ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript) ![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react) ![React Native](https://img.shields.io/badge/React_Native-181717?style=flat-square&logo=react) |
+
+</div>
+
+<br>
+
+<!-- ================================================== -->
+<!--                     RECOGNITION                    -->
+<!-- ================================================== -->
+
+## `07` — Recognition
+
+| Year | Recognition | Organization |
+| :---: | :--- | :--- |
+| **2026** | Technology Excellence Award | Nokia |
+| **2025** | Doctoral Thesis Award | Aalto University |
+| **2023** | Nokia Foundation Scholarship | Nokia Foundation |
+| **2023** | TES Research Grant | TES |
+| **2022** | HPY Research Grant | HPY Research Foundation |
+| — | Marie Skłodowska-Curie Researcher | European Union |
+
+<br>
+
+<!-- ================================================== -->
+<!--                     OPEN SOURCE                    -->
+<!-- ================================================== -->
+
+## `08` — Open Source Activity
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=94a3b8&line=14b8a6&point=ffffff&area=true&area_color=0f766e&hide_border=true&custom_title=Building%20in%20the%20Open" />
+
+</div>
+
+<br>
+
+<!-- ================================================== -->
+<!--                        FOOTER                      -->
+<!-- ================================================== -->
+
+<div align="center">
+
+---
+
+<br>
+
+### The physical world is the next interface.
+
+*Perception. Intelligence. Action.*
+
+<br>
+
+<a href="https://scholar.google.com/scholar?q=Dariush+Salami">Research</a>
+&nbsp; / &nbsp;
+<a href="https://github.com/Sens-Wear">Open Source</a>
+&nbsp; / &nbsp;
+<a href="https://sens-wear.com/">Entrepreneurship</a>
+
+<br><br>
+
+<sub>RESEARCHING THE FUTURE. ENGINEERING IT INTO EXISTENCE.</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080c14,50:172536,100:0f766e&height=100&section=footer" />
+
+</div>
