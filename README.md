@@ -473,7 +473,7 @@ accelerating wearable technology research.
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0d1117&color=94a3b8&line=14b8a6&point=ffffff&area=true&area_color=0f766e&hide_border=true&custom_title=Building%20in%20the%20Open" />
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=dariush-salami&bg_color=0d1117&color=94a3b8&line=14b8a6&point=ffffff&area=true&area_color=0f766e&hide_border=true&custom_title=Building%20in%20the%20Open" />
 
 </div>
 
